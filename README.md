@@ -1,6 +1,6 @@
 # Agentes do Copilot — Bruno Bianco dos Santos
 
-Agentes personalizados do GitHub Copilot, baseados nos Gems do Gemini do Bruno.
+Agentes personalizados do GitHub Copilot do Bruno.
 
 ## Agentes (em `.github/agents/`)
 - Rhárion Leilão e Vendas
@@ -9,6 +9,10 @@ Agentes personalizados do GitHub Copilot, baseados nos Gems do Gemini do Bruno.
 - Cobrança e Caixa
 - Pronúncia Inglês
 - Criador de Prompts
+- Professor de Programação
+- Construtor das Ferramentas Rhárion
+- Revisor de Código
+- Assistente Acadêmico ABNT
 
 ## Como usar
 Abra esta pasta no VS Code com a extensão GitHub Copilot e escolha o agente no seletor do Copilot Chat.
